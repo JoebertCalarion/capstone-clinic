@@ -1,0 +1,271 @@
+/* Reusable component styles */
+
+/* QR Code Scanner */
+.qr-section {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.qr-image {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 20px;
+}
+
+.scan-result {
+  background: #f2f2f2;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px auto;
+  width: 60%;
+  text-align: left;
+}
+
+.scan-result p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+}
+
+/* Filter Section */
+.filter-section {
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-section input {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.filter-section label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.filter-section select {
+  padding: 8px;
+  margin-right: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.filter-section button {
+  padding: 8px 16px;
+  background-color: #9a1c1c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filter-section button:hover {
+  background-color: #b52d2d;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 8px 16px;
+  background-color: #eee;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tab.active, .tab:hover {
+  background-color: #9a1c1c;
+  color: #fff;
+}
+
+/* Action Buttons */
+.action-btn {
+  padding: 6px 12px;
+  background-color: #004b23;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background-color: #006c3b;
+}
+
+.accept-btn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 5px;
+  transition: all 0.3s ease;
+}
+
+.decline-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.accept-btn:hover {
+  background: #45a049;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.decline-btn:hover {
+  background: #e53935;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.view-btn {
+  padding: 5px 10px;
+  background-color: #9a1c1c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background-color: #b62d2d;
+}
+
+/* Student Profile */
+.student-profile {
+  background-color: #f4f4f4;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+}
+
+.student-profile p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.status-cleared {
+  color: green;
+  font-weight: bold;
+}
+
+.status-observation {
+  color: orange;
+  font-weight: bold;
+}
+
+/* Form Section */
+.form-section {
+  margin-top: 20px;
+  max-width: 500px;
+}
+
+.form-section label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.form-section input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.form-section select {
+  padding: 8px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.form-section button {
+  margin-right: 10px;
+  padding: 10px 20px;
+  background-color: #9a1c1c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-section button:hover {
+  background-color: #b52d2d;
+}
+
+.form-buttons {
+  margin-top: 15px;
+}
+
+/* Record Form */
+.record-form {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.record-form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.record-form input,
+.record-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.record-form textarea {
+  resize: vertical;
+}
+
+/* Search Section */
+.search-section {
+  margin: 20px 0;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+/* Archive Section */
+.archive-section {
+  margin: 30px 0;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.archive-section h2 {
+  margin-bottom: 15px;
+  color: #9a1c1c;
+}
