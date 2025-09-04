@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Medical Record</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>CTU BANTAYAN E-CLINIC</h2>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="appointment.html">Manage Appointment</a>
+        <a href="medical-record.html">Student Medical Record</a>
+        <a href="reports.html">Reports</a>
+        <a href="archive.html">archived</a>
+        <a href="#" class="logout-btn" onclick="logout()">Logout</a>
+      </nav>
+    </aside>
+
+
+   <main class="main-content">
+  <h2>Student Medical Record</h2>
+
+  <label for="studentSearch">Search Student:</label>
+<input type="text" id="studentSearch" placeholder="Type student name..." />
+<button onclick="searchStudent()">Search</button>
+
+<select id="courseSelect" style="margin-left: 10px;">
+  <option value="">Select Course</option>
+  <option value="BSIT">BSIT</option>
+  <option value="BSHM">BSHM</option>
+  <option value="IE">IE</option>
+  <option value="BTLED">BTLED</option>
+  <option value="FISHERIES">FISHERIES</option>
+</select>
+
+<select id="yearLevelSelect" style="margin-left: 10px;">
+  <option value="">Select Year Level</option>
+  <option value="1st year">1st year</option>
+  <option value="2nd year">2nd year</option>
+  <option value="3rd year">3rd year</option>
+  <option value="4th year">4th year</option>
+</select>
+
+  <div class="record-form">
+    <label>Full Name: <input type="text" id="name" readonly></label>
+    <label>Student ID: <input type="text" id="studentID" readonly></label>
+    <label>Date: <input type="date" id="date"></label>
+    <label>Diagnosis:
+      <textarea id="diagnosis" rows="3"></textarea>
+    </label>
+
+    <div class="form-buttons">
+      <button onclick="saveRecord()">Save</button>
+      <button onclick="clearForm()">Clear</button>
+    </div>
+  </div>
+
+  <h3>Saved Records</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Student ID</th>
+        <th>Course</th>
+        <th>Year Level</th>
+        <th>Date</th>
+        <th>Diagnosis</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="recordTable"></tbody>
+  </table>
+</main>
+
+
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

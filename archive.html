@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Archive - CTU Bantayan E-Clinic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>CTU BANTAYAN E-CLINIC</h2>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="appointment.html">Manage Appointment</a>
+        <a href="medical-record.html">Student Medical Record</a>
+        <a href="reports.html">Reports</a>
+        <a href="archive.html">archived</a>
+        <a href="#" class="logout-btn" onclick="logout()">Logout</a>
+      </nav>
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <h1>Archived Records</h1>
+      <p>Here you can view all archived appointments and student records.</p>
+      
+      <div class="archive-section">
+        <h2>Archived Appointments</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Student Name</th>
+              <th>Appointment Date</th>
+              <th>Status</th>
+              <th>Restore</th>
+            </tr>
+          </thead>
+          <tbody id="archivedAppointments">
+            <!-- Data loaded via JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="archive-section">
+        <h2>Archived Student Records</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Student Name</th>
+              <th>Course & Year</th>
+              <th>Reason</th>
+              <th>Restore</th>
+            </tr>
+          </thead>
+          <tbody id="archivedRecords">
+            <!-- Data loaded via JS -->
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Reports</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>CTU BANTAYAN E-CLINIC</h2>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="appointment.html">Manage Appointment</a>
+        <a href="medical-record.html">Student Medical Record</a>
+        <a href="reports.html">Reports</a>
+        <a href="archive.html">archived</a>
+        <a href="#" class="logout-btn" onclick="logout()">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <h2>Reports</h2>
+
+      <div class="search-section">
+  <label for="searchName">Search by Name:</label>
+ <input type="text" id="searchName" placeholder="Search by name..." onkeyup="searchByName()">
+<select id="reportFilter" onchange="filterReports()">
+  <option value="">All</option>
+  <option value="August">August</option>
+  <option value="Sick Leave">Sick Leave</option>
+  <option value="Fit to Work">Fit to Work</option>
+</select>
+<button onclick="printReport()">Print</button>
+
+<table border="1" width="100%">
+  <thead>
+    <tr>
+      <th>Full Name</th>
+      <th>Date</th>
+      
+      <th>Reason</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody id="reportTableBody"></tbody>
+</table>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

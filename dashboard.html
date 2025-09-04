@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <button class="settings-btn" onclick="openSettings()" title="Settings">⚙️</button>
+        <h2>CTU BANTAYAN E-CLINIC</h2>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="appointment.html">Manage Appointment</a>
+        <a href="medical-record.html">Student Medical Record</a>
+        <a href="reports.html">Reports</a>
+        <a href="archive.html">archived</a>
+        <a href="#" class="logout-btn" onclick="logout()">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <h2>Overview</h2>
+
+      <div class="card-row">
+        <div class="card">Today's Appointment<br><strong id="todayCount">06</strong></div>
+        <div class="card">Total Students Checked-in<br><strong id="checkedCount">28</strong></div>
+        <div class="card">Pending Requests<br><strong id="pendingCount">18</strong></div>
+      </div>
+
+      <div class="table-container">
+        <h3>Appointment Overview</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Appointment Time</th>
+              <th>Full Name</th>
+              <th>Reason for Visit</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="appointmentTable">
+            <!-- JS will populate this -->
+          </tbody>
+        </table>
+
+        <!-- Scan QR-Code Button -->
+        <div style="margin-top: 20px;">
+          <button id="startScanBtn">Scan QR-Code</button>
+        </div>
+
+        <!-- QR Code Scanner UI -->
+        <div id="qr-reader" style="width: 300px; margin-top: 15px; display:none;"></div>
+        <div id="qr-result" style="margin-top: 10px; font-weight: bold;"></div>
+      </div>
+    </main>
+  </div>
+
+  
+  </div>
+
+  <script src="https://unpkg.com/html5-qrcode/minified/html5-qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

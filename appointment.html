@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Manage Appointment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>CTU BANTAYAN E-CLINIC</h2>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="appointment.html">Manage Appointment</a>
+        <a href="medical-record.html">Student Medical Record</a>
+        <a href="reports.html">Reports</a>
+        <a href="archive.html">archived</a>
+        <a href="#" class="logout-btn" onclick="logout()">Logout</a>
+      </nav>
+    </aside>
+
+
+    <main class="main-content">
+      <h2>Manage Appointment</h2>
+
+      <div class="filter-section">
+        <input type="text" id="searchBox" placeholder="Search by student name..." oninput="filterAppointments()">
+        <div class="tabs">
+          <button onclick="filterByStatus('All')" class="tab active">All</button>
+          <button onclick="filterByStatus('Today')" class="tab">Today</button>
+          <button onclick="filterByStatus('Pending')" class="tab">Pending</button>
+          <button onclick="filterByStatus('Accepted')" class="tab">Accepted</button>
+          <button onclick="filterByStatus('Declined')" class="tab">Declined</button>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>full Name</th>
+              <th>Reason</th>
+              
+              <th>Schedule</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="appointmentBody">
+            <!-- Appointments rendered here -->
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
