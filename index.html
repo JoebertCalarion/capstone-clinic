@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CTU BANTAYAN E-CLINIC - Landing Page</title>
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <style>
+    /* Additional modern styles for landing page */
+    .hero {
+      background: linear-gradient(135deg, #9a1c1c 0%, #b52d2d 100%);
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+      border-radius: 8px;
+      margin-bottom: 40px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+    .hero .cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+    .feature-card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 300px;
+      transition: transform 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+    .feature-card h3 {
+      color: #9a1c1c;
+      margin-bottom: 10px;
+    }
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background: #f5f5f5;
+      margin-top: 40px;
+    }
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+    <main class="main-content">
+      <section class="hero">
+        <h1>Welcome to CTU BANTAYAN E-CLINIC</h1>
+        <p>Your trusted partner in healthcare management. Schedule appointments, manage records, and access reports seamlessly.</p>
+        <div class="cta-buttons">
+          <a href="login.html"><button>Login</button></a>
+          <a href="register.html"><button>Register</button></a>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="feature-card">
+          <h3>Manage Appointments</h3>
+          <p>Easily schedule and track your appointments with our user-friendly system.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Medical Records</h3>
+          <p>Access and manage student medical records securely and efficiently.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Reports & Analytics</h3>
+          <p>Generate detailed reports for better insights into healthcare data.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2023 CTU BANTAYAN E-CLINIC. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/navigation.js"></script>
+</body>
+</html>
